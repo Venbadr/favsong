@@ -51,6 +51,7 @@ h1 {
     font-size: clamp(2.4rem, 7vw, 4.25rem);
     line-height: 1.08;
     letter-spacing: -0.04em;
+    margin-left: -10px;
 }
 
 h2 {
