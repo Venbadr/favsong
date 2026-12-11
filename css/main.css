@@ -122,6 +122,49 @@ h2 {
     text-transform: uppercase;
 }
 
+.song-player {
+    margin: 0 0 32px;
+    padding: 18px;
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--page-glow), transparent 72%), var(--card);
+    box-shadow: 0 10px 28px var(--card-shadow);
+}
+
+.song-player h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.song-player h3::before {
+    content: '♫';
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--page-glow);
+    color: var(--accent);
+    font-size: 1.15rem;
+}
+
+.song-player__audio {
+    width: 100%;
+    accent-color: var(--accent);
+    border-radius: 999px;
+}
+
+.song-player__audio:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
 .song {
     margin: 0;
     overflow-x: auto;
@@ -151,6 +194,12 @@ h2 {
 
     h2 {
         margin-bottom: 24px;
+    }
+
+    .song-player {
+        margin-bottom: 24px;
+        padding: 14px;
+        border-radius: 16px;
     }
 
     .song {
