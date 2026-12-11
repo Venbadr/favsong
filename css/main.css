@@ -173,6 +173,28 @@ h2 {
     white-space: pre-wrap;
 }
 
+.song-line {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    padding: 0 0.35em;
+    margin-left: -0.35em;
+    border-radius: 0.45em;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.song-line.is-active {
+    background: var(--page-glow);
+    color: var(--accent);
+    box-shadow: inset 3px 0 var(--accent);
+    font-weight: 700;
+}
+
+.song__spacer {
+    display: block;
+    height: 1.9em;
+}
+
 @media (max-width: 600px) {
     body {
         padding: 68px 14px 12px;
