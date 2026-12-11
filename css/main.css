@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    color-scheme: light;
+    font-family: 'DM Sans', sans-serif;
+    background: #fff7f4;
+    color: #392b32;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 48px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    background:
+        radial-gradient(ellipse at 12% 8%, rgba(255, 190, 198, 0.42), transparent 34rem),
+        #fff7f4;
+}
+
+main {
+    width: min(100%, 760px);
+    padding: clamp(32px, 7vw, 64px);
+    border: 1px solid rgba(137, 79, 96, 0.12);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 24px 70px rgba(105, 51, 70, 0.11);
+}
+
+footer {
+    width: min(100%, 760px);
+    padding: 8px 0;
+    color: #936b78;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    color: #b62d62;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.4rem, 7vw, 4.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+h2 {
+    margin: 14px 0 32px;
+    color: #936b78;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.song {
+    margin: 0;
+    overflow-x: auto;
+    color: #493b41;
+    font: 500 1rem/1.9 'DM Sans', sans-serif;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 14px 12px;
+        gap: 16px;
+    }
+
+    main {
+        padding: 30px 24px;
+        border-radius: 20px;
+    }
+
+    h2 {
+        margin-bottom: 24px;
+    }
+
+    .song {
+        font-size: 0.94rem;
+        
+    }
+}
